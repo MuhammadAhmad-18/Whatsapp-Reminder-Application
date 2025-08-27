@@ -1,7 +1,7 @@
 # Whatsapp-Reminder-Application
 A Python-based desktop application that allows users to schedule and send automated reminders via WhatsApp.
 
-✨ Features
+✨ Features<br>
 ✅ Intuitive GUI: Clean, professional interface with WhatsApp-inspired design
 
 ✅ Reminder Scheduling: Set reminders with title, description, recipient number, date and time
